@@ -1,0 +1,56 @@
+Third-party notices
+
+SwiftTerm
+
+The terminal engine is based on SwiftTerm v1.20.0, with local changes to the
+macOS text renderer. SwiftTerm-MIT.txt reproduces the license distributed with
+the vendored sources, including the xterm.js, SourceLair and Christopher
+Jeffrey notices.
+https://github.com/migueldeicaza/SwiftTerm/tree/5d14406844143538cd8f8851d2d8a67c1fe443e5
+
+SIXEL colors
+
+SwiftTerm's SixelDcsHandler.swift contains a port of color routines from
+libsixel's src/fromsixel.c. Its file header credits kmiya@culti for the
+original implementation and identifies Hayaki Saito's changes and MIT
+relicensing. libsixel-fromsixel-header.txt preserves that header and
+libsixel-MIT.txt gives the upstream license.
+https://github.com/saitoha/libsixel/blob/72ed7d6b4a2252a6245567908c32c4e8e8c226ea/src/fromsixel.c
+https://github.com/saitoha/libsixel/blob/72ed7d6b4a2252a6245567908c32c4e8e8c226ea/LICENSE
+
+Implicit URL and path detection
+
+The regular expression in SwiftTerm's Terminal.swift adapts Ghostty's default
+URL and path patterns to ICU. Ghostty-MIT.txt gives the upstream license.
+https://github.com/ghostty-org/ghostty/blob/4344d66ff2b8c9d865bc648d5ae4f96abed3757a/src/config/url.zig
+https://github.com/ghostty-org/ghostty/blob/4344d66ff2b8c9d865bc648d5ae4f96abed3757a/LICENSE
+
+Unicode data
+
+Unicode-v3.txt contains the Unicode data and software license. SwiftTerm's
+UnicodeWidthData.swift includes ranges derived from EastAsianWidth.txt and
+emoji/emoji-variation-sequences.txt. The bundled width ranges (123) and
+variation-selector ranges (183) match those generated from UCD 17.0.0.
+ArabicShapingData.swift identifies ArabicShaping.txt and UnicodeData.txt as
+its source. BidiMirroringData.swift identifies BidiMirroring.txt as its source.
+https://www.unicode.org/Public/17.0.0/ucd/
+https://www.unicode.org/Public/17.0.0/ucd/emoji/emoji-variation-sequences.txt
+https://github.com/migueldeicaza/SwiftTerm/blob/v1.20.0/scripts/regen_unicode_width_data.py
+https://www.unicode.org/license.txt
+
+The 297 numeric diacritics in KittyPlaceholder.swift match the ordered table
+in the kitty graphics protocol. The protocol table is derived from Unicode
+6.0.0 UnicodeData.txt.
+https://sw.kovidgoyal.net/kitty/graphics-protocol/#unicode-placeholders
+https://sw.kovidgoyal.net/kitty/_downloads/f0a0de9ec8d9ff4456206db8e0814937/rowcolumn-diacritics.txt
+
+Light palette
+
+The light palette uses colors from Better Selenized Light, distributed in
+Better Solarized + Selenized v0.10.9. Better-Selenized-Light-MIT.txt gives
+the extension's MIT license. Its terminal ANSI palette uses Solarized colors.
+Solarized-MIT.txt gives Ethan Schoonover's license. The extension also
+credits Jan Warchoł's Selenized project, whose license is in Selenized-MIT.txt.
+https://github.com/edheltzel/vscode-better-solarized/tree/d0cf30e52fed622081c6d151b83f040e08bd6736
+https://github.com/altercation/solarized/blob/62f656a02f93c5190a8753159e34b385588d5ff3/LICENSE
+https://github.com/jan-warchol/selenized/blob/9a753d5c575c48e29eeb2be745d9571b4cec42b3/LICENSE.txt
